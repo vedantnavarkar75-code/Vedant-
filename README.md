@@ -34,13 +34,8 @@ This is an educational prototype and not legal advice, a legal opinion, a certif
 
 The Act and Rules have phased commencement. Before relying on any provision or deadline, check the applicable commencement notification and the latest official Gazette text. Do not assume every obligation is already in force.
 
-## Suggested next steps
 
-- Complete the statutory research with official sources.
-- Add a dated source register.
-- Review the notice and consent templates against the applicable provisions and Rules.
-- Create a simple demonstrator only after documenting its intended behaviour and limitations.
-
+- 
 ## Sources to consult
 
 - India Code: https://www.indiacode.nic.in/
