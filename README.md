@@ -46,5 +46,3 @@ The Act and Rules have phased commencement. Before relying on any provision or d
 - India Code: https://www.indiacode.nic.in/
 - Ministry of Electronics and Information Technology: https://www.meity.gov.in/
 - Official Gazette of India: https://egazette.gov.in/
-
-**Important:** Cite the exact Act section, Rule, notification, and version/date when making a legal claim.
