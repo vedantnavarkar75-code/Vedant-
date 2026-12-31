@@ -2,8 +2,8 @@
 
 **Project type:** Legal-Tech / statutory compliance prototype  
 **Status:** Initial documentation prototype  
-**Prepared by:** [Your name]  
-**Last reviewed:** [Add date]
+**Prepared by:** Vedant Navarkar 
+**Last reviewed:** 31-12-2026
 
 ## Project purpose
 
